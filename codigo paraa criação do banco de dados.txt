@@ -1,0 +1,39 @@
+-- Script de criação do banco de dados do Projeto Produtos (MySQL)
+
+create database if not exists produtos;
+
+use produtos;
+
+create table if not exists tb_produto(
+    id BIGINT AUTO_INCREMENT NOT NULL PRIMARY KEY,
+    nome VARCHAR(250) NOT NULL,
+    categoria VARCHAR(50) NOT NULL,
+    preco DOUBLE NOT NULL
+);
+
+create table if not exists tb_cliente(
+    id BIGINT AUTO_INCREMENT NOT NULL PRIMARY KEY,
+    nome VARCHAR(250) NOT NULL,
+    cpf VARCHAR(14) NOT NULL,
+    email VARCHAR(250),
+    telefone VARCHAR(20),
+    endereco VARCHAR(250)
+);
+
+create table if not exists tb_fornecedor(
+    id BIGINT AUTO_INCREMENT NOT NULL PRIMARY KEY,
+    razao_social VARCHAR(250) NOT NULL,
+    cnpj VARCHAR(18) NOT NULL,
+    email VARCHAR(250),
+    telefone VARCHAR(20),
+    endereco VARCHAR(250)
+);
+
+create table if not exists tb_funcionario(
+    id BIGINT AUTO_INCREMENT NOT NULL PRIMARY KEY,
+    nome VARCHAR(250) NOT NULL,
+    cpf VARCHAR(14) NOT NULL,
+    cargo VARCHAR(100) NOT NULL,
+    salario DOUBLE NOT NULL,
+    data_admissao DATE NOT NULL
+);
