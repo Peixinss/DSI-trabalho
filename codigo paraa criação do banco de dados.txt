@@ -22,7 +22,7 @@ create table if not exists tb_cliente(
 
 create table if not exists tb_fornecedor(
     id BIGINT AUTO_INCREMENT NOT NULL PRIMARY KEY,
-    razao_social VARCHAR(250) NOT NULL,
+    razaoSocial VARCHAR(250) NOT NULL,
     cnpj VARCHAR(18) NOT NULL,
     email VARCHAR(250),
     telefone VARCHAR(20),
@@ -35,5 +35,5 @@ create table if not exists tb_funcionario(
     cpf VARCHAR(14) NOT NULL,
     cargo VARCHAR(100) NOT NULL,
     salario DOUBLE NOT NULL,
-    data_admissao DATE NOT NULL
+    dataAdmissao DATE NOT NULL
 );
